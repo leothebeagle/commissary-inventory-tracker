@@ -1,1 +1,1 @@
-Inventory tracker for Pizzeria commissary warehouse
+Inventory tracker for pizzeria commissary warehouse
